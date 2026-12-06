@@ -4,8 +4,8 @@ I also build [Zirel POS](https://zirelpos.com) and maintain open-source Flutter 
 
 <blockquote>
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=elrizwiraswara&layout=compact&langs_count=5&hide=html%2Ccmake%2Ckotlin%2Cswift%2Cc%2Ccss%2Cruby%2Cpowershell%2Ctypescript&hide_border=true&theme=github_dark">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=elrizwiraswara&layout=compact&langs_count=5&hide=html%2Ccmake%2Ckotlin%2Cswift%2Cc%2Ccss%2Cruby%2Cpowershell%2Ctypescript&hide_border=true&theme=default" alt="Most used languages">
+<source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=elrizwiraswara&layout=compact&langs_count=5&hide=html%2Ccmake%2Ckotlin%2Cswift%2Cc%2Ccss%2Cruby%2Cpowershell%2Ctypescript&hide_border=true&theme=github_dark">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=elrizwiraswara&layout=compact&langs_count=5&hide=html%2Ccmake%2Ckotlin%2Cswift%2Cc%2Ccss%2Cruby%2Cpowershell%2Ctypescript&hide_border=true&theme=default" alt="Most used languages">
 </picture>
 </blockquote>
 
